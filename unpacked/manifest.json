@@ -1,0 +1,30 @@
+{
+  "model": "X100S",
+  "slug": "x100s",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "1.33",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "bd0530be00e22d9e807f295acb51693c1ede47e5ee6d276169a67c7beb7cf08d",
+  "streams": [
+    {
+      "file": "stream_00_0xec25c.bin",
+      "offsetHex": "0xec25c",
+      "wordBits": 32,
+      "baseHex": "0x61c400",
+      "entryHex": "0x692610",
+      "gzName": "stream_00_0xec25c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x22825c.bin",
+      "offsetHex": "0x22825c",
+      "wordBits": 32,
+      "baseHex": "0xeeba40",
+      "entryHex": "0x1076ab0",
+      "gzName": "stream_01_0x22825c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
